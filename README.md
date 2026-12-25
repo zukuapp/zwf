@@ -1,7 +1,7 @@
 <!-- BEGIN ZUKU OFFICIAL BRAND -->
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
-  <a href="https://docs.zuzunza.com/">
+  <a href="https://zuku.kr/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
         srcset="docs/branding/zuku-logo-dark.png">
@@ -14,9 +14,21 @@
 <!-- markdownlint-enable MD033 MD041 -->
 <!-- END ZUKU OFFICIAL BRAND -->
 
-# ZWF2: HTML5 게임 패키지
+<!-- markdownlint-disable MD013 MD033 -->
+<p align="center">
+  <a href="https://zuku.kr/w/updates"><img alt="ZUKU 엔진 Shizuku III" src="https://img.shields.io/badge/ZUKU-Shizuku%20III-00BCF2"></a>
+  <img alt="CoreEngine XP" src="https://img.shields.io/badge/CoreEngine-XP-EC008C">
+  <a href="CHANGELOG.md"><img alt="버전 v27.26102701" src="https://img.shields.io/badge/version-v27.26102701-FFD600"></a>
+</p>
+<p align="center">
+  <a href="https://zuku.kr/">ZUKU</a> ·
+  <a href="https://docs.zuzunza.com/">개발 문서</a> ·
+  <a href="https://zuku.kr/w/updates">업데이트</a> ·
+  <a href="https://github.com/zukuapp/.github/blob/main/docs/repository-map.md">저장소 지도</a>
+</p>
+<!-- markdownlint-enable MD013 MD033 -->
 
-![version](https://img.shields.io/badge/version-v27.26102701-informational)
+# ZWF2: HTML5 게임 패키지
 
 ## 개요
 
@@ -25,6 +37,8 @@
 이 컴파일러는 ZWF2만 출력합니다. 파일은 16바이트 `ZWF2` 헤더, JSON 매니페스트, ZIP으로 구성됩니다. 프로필은 `profile: "html5-sandbox/2"`입니다.
 
 `.zwf`는 호환 플레이어가 실행합니다. 플레이어는 사용 전에 파일을 검증하고, 게임을 불투명 출처의 제한된 iframe에 넣고, 응답 헤더 CSP와 브라우저 권한 제한을 적용해야 합니다. 플레이어 구현은 [필수 동작](SPEC.md#mandatory-player-behavior)을 따라야 합니다.
+
+JUMP는 ZWF5 게임도 재생합니다. ZWF5는 ZWF2와 다른 형식이며 이 도구로 만들거나 검사할 수 없습니다.
 
 ZUKBOX의 이전 ZWF1 바이너리도 `.zwf` 확장자를 사용하지만 다른 형식입니다. ZWF1의 파서와 초안 명세는 [`zukbox-runtime`](https://github.com/zukuapp/zukbox-runtime)에 있습니다.
 
